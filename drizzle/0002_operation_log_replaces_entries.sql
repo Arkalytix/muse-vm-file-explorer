@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS entries;
+--> statement-breakpoint
+CREATE TABLE op_log (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  op TEXT NOT NULL,
+  path TEXT NOT NULL,
+  detail TEXT NOT NULL,
+  ok INTEGER NOT NULL DEFAULT 1,
+  created_at INTEGER NOT NULL
+);

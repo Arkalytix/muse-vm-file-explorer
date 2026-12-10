@@ -1,0 +1,10 @@
+node_modules/
+.bun-cache/
+dist/
+*.db
+*.db-shm
+*.db-wal
+.space-build*/
+audits/
+.harness/
+.env*

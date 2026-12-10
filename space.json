@@ -1,0 +1,9 @@
+{
+  "description": "A file explorer space for this Muse VM: a web app with a real filesystem backend rooted at the VM's home directory, so the user can browse folders (including workspace), preview and download files, edit text and Markdown files, and create, upload, move or delete files on disk. Paths starting with a dot segment are blocked for safety, and all paths are confined to the home directory.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "VM 檔案總管",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "muse-vm-file-explorer"
+}
